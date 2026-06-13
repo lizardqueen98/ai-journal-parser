@@ -1,0 +1,17 @@
+# virtual envs
+.venv/
+env/
+venv/
+ENV/
+
+# python cache
+__pycache__/
+*.pyc
+
+# data & logs
+data/
+*.jsonl
+*.csv
+
+# editor cruft
+.DS_Store

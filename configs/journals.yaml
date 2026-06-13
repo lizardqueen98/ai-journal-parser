@@ -1,0 +1,25 @@
+journals:
+  - key: misq
+    name: "MIS Quarterly"
+    issn: ["2162-9730", "0276-7783"]     # eISSN, ISSN
+  - key: isr
+    name: "Information Systems Research"
+    issn: ["1526-5536", "1047-7047"]     # eISSN, ISSN
+  - key: joc
+    name: "INFORMS Journal on Computing"
+    issn: ["1526-5528", "1091-9856"]     # eISSN, ISSN
+  - key: mksc
+    name: "Marketing Science"
+    issn: ["1526-548X", "0732-2399"]     # eISSN, ISSN
+  - key: or
+    name: "Operations Research"
+    issn: ["1526-5463", "0030-364X"]     # eISSN, ISSN
+  - key: msom
+    name: "Manufacturing & Service Operations Management"
+    issn: ["1526-5498", "1523-4614"]     # eISSN, ISSN
+  - key: orgsci
+    name: "Organization Science"
+    issn: ["1526-5455", "1047-7039"]     # eISSN, ISSN
+  - key: ms
+    name: "Management Science"
+    issn: ["1526-5501", "0025-1909"]     # eISSN, ISSN

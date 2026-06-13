@@ -1,0 +1,11 @@
+beautifulsoup4
+lxml
+trafilatura
+requests
+pandas
+pyyaml
+openpyxl
+pydantic
+statsmodels
+matplotlib
+tqdm
